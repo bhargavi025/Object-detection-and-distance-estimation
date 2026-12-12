@@ -1,3 +1,5 @@
+Name - Bhargavi Newale
+
 # Object-detection-and-distance-estimation
 YOLOv11-based object detection, monocular distance estimation, and edge optimization using FP16 and INT8 quantization for robotics navigation.
 
@@ -26,7 +28,7 @@ Validation instances: 4,379
 
 #Distance Estimation
 Distance is estimated using the monocular camera geometry formula:
-[D = \frac{f \times W}{P}]
+D = (f * W) / P
 
 Where:
 D = Estimated distance
@@ -48,3 +50,7 @@ Object-detection-and-distance-estimation/
 ├── results/
 ├── docs/
 └── outputs/
+
+Contact:
+Mobile No. - 9699927484
+Email - bhargavinewale@gmail.com
