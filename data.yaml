@@ -1,0 +1,12 @@
+path: ../datasets/combined
+
+train: images/train
+val: images/val
+test: images/test
+
+nc: 4
+names:
+  0: traffic_cone
+  1: guard_rail
+  2: road_barrier
+  3: stop_sign

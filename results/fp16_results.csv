@@ -1,0 +1,2 @@
+Model,Device,Precision_Mode,Precision,Recall,mAP50,mAP50-95,Latency_ms,FPS,Checkpoint_Size_MB
+Custom YOLOv8 FP16,NVIDIA GeForce RTX 3050 6GB,FP16,0.730685809,0.676075827,0.701866414,0.362910021,25.5,39.21,5.22

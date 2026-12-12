@@ -1,0 +1,2 @@
+Model,Device,Precision_Mode,Precision,Recall,mAP50,mAP50-95,Latency_ms,FPS,Checkpoint_Size_MB
+Custom YOLO CPU FP32,CPU,FP32,0.73289826,0.676280017,0.702538847,0.36394957,53.87,18.56,5.22

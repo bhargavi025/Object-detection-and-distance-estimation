@@ -1,0 +1,11 @@
+ultralytics==8.4.232
+torch==2.7.1
+torchvision==0.22.1
+opencv-python
+numpy
+pandas
+matplotlib
+scikit-learn
+openvino==2025.3.0
+nncf==2.18.0
+PyYAML
